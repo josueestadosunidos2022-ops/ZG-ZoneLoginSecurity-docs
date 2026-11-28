@@ -1,5 +1,19 @@
 # ZoneLoginSecurity
 
+## 1.2.0
+
+### English
+
+Update only the server to 1.2.0. The existing 1.0.3 client stays compatible. An explicitly confirmed command issued in the dedicated-server console can reopen registration after a world replacement. It creates a backup before clearing credentials. A normal upgrade preserves account data. ZoneCore is required on the server.
+
+### Español
+
+Actualiza solo el servidor a 1.2.0. El cliente 1.0.3 sigue siendo compatible. Un comando confirmado desde la consola del servidor dedicado puede reabrir el registro al sustituir un mundo. Antes de borrar credenciales crea un respaldo. Una actualización normal conserva las cuentas. ZoneCore es obligatorio en servidor.
+
+[CurseForge](https://www.curseforge.com/minecraft/mc-mods/zoneloginsecurity)
+
+## Earlier documentation / Documentación anterior
+
 ## English
 
 Pre-world account registration, encrypted login transport, sessions, administrator leases and audit controls for Minecraft 1.20.1 / Forge 47.4.x. Current pair: **server 1.1.3 + client 1.0.3**. Both files belong to one CurseForge project. The server requires ZoneCore 2.1.2+; ZoneLag 4.2.0+ is an optional server integration. ZoneSecurity 2.1.0 is **included inside the server JAR**; do not install a separate ZoneSecurity JAR. Use the ZoneLoginSecurity client, not the ZoneLag login client, when this authentication service owns accounts.
@@ -17,4 +31,3 @@ El login se verifica antes de entrar al mundo. El cliente fija la huella **públ
 Los TOML están en `config/zoneloginsecurity/`: `general.toml`, `registration.toml`, `credentials.toml`, `sessions.toml`, `administration.toml`, `storage.toml`, `audit.toml` y otros. Consulta [configuración y actualización segura](CONFIGURATION.md) y [compatibilidad](RELEASES.md). No compartas bases de cuentas, identidad privada, contraseñas, códigos ni TOML reales.
 
 © Elgochogms. This repository contains documentation and a avatar only; bundled third-party libraries retain their own licenses.
-

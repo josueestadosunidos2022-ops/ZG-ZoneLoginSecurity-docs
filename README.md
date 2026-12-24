@@ -1,5 +1,21 @@
 # ZoneLoginSecurity
 
+## Current version / Versión actual: 1.2.1 (server) / 1.0.3 (client)
+
+### English
+
+Moves session database lookups off the server tick. Session revocation and account locks remain enforced. The existing client remains compatible.
+
+### Español
+
+Saca del tick del servidor las consultas de sesiones a la base de datos. Se mantienen la revocación de sesiones y los bloqueos de cuenta. El cliente existente sigue siendo compatible.
+
+[Files on CurseForge / Archivos en CurseForge](https://www.curseforge.com/projects/1738052/files)
+
+## Previous documentation / Documentación anterior
+
+The versions named below are historical. / Las versiones citadas abajo son históricas.
+
 ## 1.2.0
 
 ### English
